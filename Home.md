@@ -2,12 +2,11 @@
 introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph introduction paragraph
 
 ***
+## The Team
+[Ewan Williams](https://github.com/EwanWilliams) - Project lead | Backend lead
 
-## Team
-[Ewan Williams](https://github.com/EwanWilliams) - INSERT ROLES
+[Kacey Laird](https://github.com/kaceylaird) - Frontend lead
 
-[Kacey Laird](https://github.com/kaceylaird) - INSERT ROLES
+[Callum Boylan](https://github.com/2boylc17) - Testing lead
 
-[Callum Boylan](https://github.com/2boylc17) - INSERT ROLES
-
-[Tim Reynolds](https://github.com/Tim-reno88) - INSERT ROLES
+[Tim Reynolds](https://github.com/Tim-reno88) - Documentation lead
