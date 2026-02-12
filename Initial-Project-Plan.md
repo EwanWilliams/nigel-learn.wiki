@@ -1,4 +1,21 @@
-# Requirements
+## Roles
+
+* Ewan - Project lead and Backend lead
+* Kacey - Frontend lead, student experience (simulation)
+* Callum - Testing lead, module creation tools
+* Tim - Documentation lead, teacher classroom management
+
+## Preliminary Tech Stack
+
+* React - Frontend framework
+* Express - Backend framework
+* Node.js - Server-side environment
+* MongoDB - DB system
+* Tailwind - CSS framework
+* Vite - Build tool
+* Cypress - Testing
+
+## Requirements
 
 We want to create an interactive learning environment based around a simulated banking app. Students will read a scenario brief, be presented with an initial state of the bank app, be given mail each week such as payslips or bills and then a questionnaire at the end of the module.
 
