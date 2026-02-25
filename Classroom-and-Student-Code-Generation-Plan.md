@@ -47,11 +47,11 @@ Generation approach
 * Reject classroom creation if `numStudents > 100` (practical safeguard)
 
 # Data storage (high level)
-## Important privacy decision
-* Student names are never stored in MongoDB.
-* If teacher wants names displayed, store mapping locally:
-    - localStorage key: `names_<classroomCode>`
-    - value: `{ "03F": "Alex", "A12": "Sam" }`
+* Important privacy decision
+1. Student names are never stored in MongoDB.
+2. If teacher wants names displayed, store mapping locally:
+    * localStorage key: `names_<classroomCode>`
+    * value: `{ "03F": "Alex", "A12": "Sam" }`
 
 ### Download marks
 Provide a CSV export endpoint returning rows like:
