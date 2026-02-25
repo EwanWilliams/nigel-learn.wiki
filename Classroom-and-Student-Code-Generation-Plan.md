@@ -19,30 +19,30 @@ Format
 * Avoid confusing characters: O/0 and I/1
 * Example: **N7K9QF**
 * Allowed characters: ABCDEFGHJKLMNPQRSTUVWXYZ23456789
+Generation
 
-## Generation
 * Randomly generate a code (length 6 recommended)
 * Check MongoDB for uniqueness using a unique index on classroomCode
 * If collision occurs (rare), regenerate
 
-## Why it’s readable
+Why it’s readable
 * Short enough to write on a whiteboard
 * Uppercase only
 * Excludes ambiguous characters
 
-# Student identification (3-digit hex codes)
+Student identification (3-digit hex codes)
 * A hexadecimal number represented by 3 characters: 000 → FFF (4096 possible values)
 * Example codes: 03F, A12, 7C9
 
-## Why it’s anonymous
+Why it’s anonymous
 * It does not contain personal data.
 * It is only meaningful inside a specific classroom
 
-## Uniqueness rule
+Uniqueness rule
 * Student hex codes must be **unique within a classroom**
 * They do not need to be unique globally (two different classrooms can both have 03F)
 
-## Generation approach
+Generation approach
 * Generate N unique numbers from 0–4095, convert to hex, pad to 3 chars
 * Reject classroom creation if `numStudents > 100` (practical safeguard)
 
