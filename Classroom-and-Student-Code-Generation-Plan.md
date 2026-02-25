@@ -14,7 +14,7 @@ This feature allows a teacher to create a classroom for the Industrial Consultin
 7. Teachers can download a CSV of marks: hex_code, mark, completion_date.
 
 # Classroom code design
-# Format 
+Format 
 * 6–8 characters, uppercase letters + digits
 * Avoid confusing characters: O/0 and I/1
 * Example: **N7K9QF**
