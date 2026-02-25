@@ -52,6 +52,6 @@ Generation approach
 2. If teacher wants names displayed, store mapping locally:
     * localStorage key: `names_<classroomCode>`
     * value: `{ "03F": "Alex", "A12": "Sam" }`
-* Download marks
-3. Provide a CSV export endpoint returning rows like:
+3.  Download marks
+4. Provide a CSV export endpoint returning rows like:
 * `studentHex, score, completedAt`
