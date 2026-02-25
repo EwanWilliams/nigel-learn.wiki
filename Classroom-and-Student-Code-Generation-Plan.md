@@ -53,5 +53,5 @@ Generation approach
     * localStorage key: `names_<classroomCode>`
     * value: `{ "03F": "Alex", "A12": "Sam" }`
 3.  Download marks
-4. Provide a CSV export endpoint returning rows like:
+* Provide a CSV export endpoint returning rows like:
 * `studentHex, score, completedAt`
