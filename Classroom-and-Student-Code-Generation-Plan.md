@@ -30,7 +30,7 @@ Why it’s readable
 * Uppercase only
 * Excludes ambiguous characters
 
-Student identification (3-digit hex codes)
+# Student identification (3-digit hex codes)
 * A hexadecimal number represented by 3 characters: 000 → FFF (4096 possible values)
 * Example codes: 03F, A12, 7C9
 
