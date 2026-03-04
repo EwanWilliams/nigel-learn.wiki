@@ -105,3 +105,15 @@ Generation approach
 3.  Download marks
 * Provide a CSV export endpoint returning rows like:
 * `studentHex, score, completedAt`
+
+---
+
+# User Flow Diagrams
+
+We have created flowcharts to describe the UX journey from both the student and teacher perspective.
+
+## Student UX Flow
+<img width="850" height="812" alt="nigel-learn-student-flow" src="https://github.com/user-attachments/assets/0d79d19b-2879-41b7-889f-da05cc3a8205" />
+
+## Teacher UX Flow
+<img width="672" height="912" alt="nigel-learn-teacher-flow" src="https://github.com/user-attachments/assets/8869ec1f-0554-43fc-9687-caf98995c795" />
