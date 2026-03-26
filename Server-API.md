@@ -2,7 +2,7 @@ A detailed description of the server API calls handling back-end and database qu
 
 # `/module`
 
-The `/module` API path deals with all things to do with the learning modules that can be created using our form (or in a raw JSON format as long as it matches the [schema](url)).
+The `/module` API path deals with all things to do with the learning modules that can be created using our form (or in a raw JSON format as long as it matches the [schema](https://github.com/EwanWilliams/nigel-learn/wiki/Server-API#module-json-schema)).
 
 ## POST `/module/new`
 
