@@ -14,6 +14,16 @@ TBD
 
 ---
 
+# `/classroom`
+
+The `/classroom` API path handles most of the user interactions for using the application in a teaching environment. Classroom creation, student mark retrieval, class module retrieval and code generation for both classrooms and students are functions of this path.
+
+## POST `/classroom/new`
+
+TBD
+
+---
+
 # Module JSON Schema
 
 nigel-learn allows for the creating of custom learning modules for delivery through the nigel-learn web app. Learning modules can be created using our module creator functionality within the web app itself, or can be written in raw JSON so long as the schema is followed.
