@@ -22,6 +22,22 @@ The `/classroom` API path handles most of the user interactions for using the ap
 
 TBD
 
+## GET `/classroom/:classId`
+
+TBD
+
+## GET `/classroom/:classId/marks`
+
+TBD
+
+## GET `/classroom/userClasses/:username`
+
+TBD
+
+## GET `/classroom/study/:classCode/:studentCode`
+
+TBD
+
 ---
 
 # Module JSON Schema
