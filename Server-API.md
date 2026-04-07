@@ -38,7 +38,7 @@ TBD
 
 TBD
 
-## GET `/classroom/study/:classCode/:studentCode`
+## `GET /classroom/study/:classCode/:studentCode`
 
 TBD
 
