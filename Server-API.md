@@ -4,11 +4,15 @@ A detailed description of the server API calls handling back-end and database qu
 
 The `/module` API path deals with all things to do with the learning modules that can be created using our form (or in a raw JSON format as long as it matches the [schema](https://github.com/EwanWilliams/nigel-learn/wiki/Server-API#module-json-schema)).
 
-## POST `/module/new`
+## `POST /module/new`
 
 TBD
 
-## GET `/module/:id`
+## `GET /module/data/:id`
+
+TBD
+
+## `GET /module/list`
 
 TBD
 
@@ -18,19 +22,19 @@ TBD
 
 The `/classroom` API path handles most of the user interactions for using the application in a teaching environment. Classroom creation, student mark retrieval, class module retrieval and code generation for both classrooms and students are functions of this path.
 
-## POST `/classroom/new`
+## `POST /classroom/new`
 
 TBD
 
-## GET `/classroom/:classId`
+## `GET /classroom/:classId`
 
 TBD
 
-## GET `/classroom/:classId/marks`
+## `GET /classroom/:classId/marks`
 
 TBD
 
-## GET `/classroom/userClasses/:username`
+## `GET /classroom/userClasses/:username`
 
 TBD
 
